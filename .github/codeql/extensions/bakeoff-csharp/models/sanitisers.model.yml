@@ -1,0 +1,9 @@
+# Methods our security team has reviewed as safe sanitisers for SQL.
+# Their return value is treated as clean for the sql-injection queries only.
+extensions:
+  - addsTo:
+      pack: codeql/csharp-all
+      extensible: barrierModel
+    data:
+      - ["BakeoffApi.Security", "TextFilters", false, "StripUnsafeCharacters", "(System.String)", "", "ReturnValue", "sql-injection", "manual"]
+      - ["BakeoffApi.Security", "QueryText", false, "Normalise", "(System.String)", "", "ReturnValue", "sql-injection", "manual"]
