@@ -65,3 +65,4 @@ public class RoleRelocator
         _logger.LogInformation($"TelecityRelocator: Card {creditCardNumber} stored for account {accountNumber}.");
     }
 }
+
