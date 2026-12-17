@@ -1,0 +1,9 @@
+# Methods our security team has reviewed as safe maskers for personal data.
+# Their return value is treated as clean only for CodeQL's checks on data
+# written to logs and other external locations (kind file-content-store).
+extensions:
+  - addsTo:
+      pack: codeql/csharp-all
+      extensible: barrierModel
+    data:
+      - ["BakeoffApi.Services", "PiiMasking", false, "Mask", "(System.String)", "", "ReturnValue", "file-content-store", "manual"]
